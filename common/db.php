@@ -1,0 +1,15 @@
+<?php
+// echo "DB Connected!!";
+
+$host = "localhost";
+$username = "root";
+$password = null;
+$databse =  "discuss";
+
+$conn = new mysqli($host, $username, $password, $databse);
+
+if($conn -> connect_error){
+    die("Database Not Connected!!". $conn -> connect_error);
+}
+
+?>
